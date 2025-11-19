@@ -1,0 +1,202 @@
+/* Apply CKEditor-like styling */
+.cms-texteditor {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* Headings */
+.cms-texteditor h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.cms-texteditor h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+.cms-texteditor h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.6rem;
+}
+
+/* Paragraphs */
+.cms-texteditor p {
+  margin-bottom: 1rem;
+}
+
+/* Lists */
+.cms-texteditor ul {
+  list-style-type: disc;
+  list-style-position: inside;
+  padding-left: 1.5rem;
+}
+
+.cms-texteditor ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+}
+
+.cms-texteditor li {
+  margin-bottom: 0.5rem;
+}
+
+/* Blockquotes */
+.cms-texteditor blockquote {
+  border-left: 4px solid #ccc;
+  padding-left: 1rem;
+  color: #555;
+  font-style: italic;
+  margin: 1rem 0;
+}
+
+/* Links */
+.cms-texteditor a {
+  color: #007bff;
+  text-decoration: underline;
+}
+
+/* Bold & Italics */
+.cms-texteditor strong {
+  font-weight: bold;
+}
+
+.cms-texteditor em {
+  font-style: italic;
+}
+
+/* Images */
+/* .cms-texteditor img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem auto;
+} */
+
+/* ======================= */
+/* PERFECT TABLE STYLING */
+/* ======================= */
+
+/* Base table reset - removes all inline styling */
+.cms-texteditor table,
+.cms-texteditor table[border],
+.cms-texteditor table[cellspacing],
+.cms-texteditor table[cellpadding],
+.cms-texteditor table[style] {
+  width: 100% !important;
+  border-collapse: separate !important; /* Changed for rounded corners */
+  border-spacing: 0 !important;
+  margin: 1.5rem 0 !important;
+  font-size: 0.9rem !important;
+  overflow-x: auto !important;
+  display: block !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 8px !important; /* Rounded corners */
+}
+
+/* Table cells - complete reset */
+.cms-texteditor table th,
+.cms-texteditor table td {
+  padding: 12px 15px !important;
+  border: 1px solid #e0e0e0 !important;
+  vertical-align: top !important;
+  text-align: left !important;
+  background: white !important;
+  color: #333 !important;
+  font-weight: normal !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  line-height: 1.5 !important;
+  position: relative !important;
+}
+
+/* Table headers */
+.cms-texteditor table th {
+  background-color: #f8f9fa !important;
+  color: #333 !important;
+  font-weight: 600 !important;
+  border-bottom: 2px solid #e0e0e0 !important;
+}
+
+/* First and last child rounding */
+.cms-texteditor table tr:first-child th:first-child {
+  border-top-left-radius: 8px !important;
+}
+
+.cms-texteditor table tr:first-child th:last-child {
+  border-top-right-radius: 8px !important;
+}
+
+.cms-texteditor table tr:last-child td:first-child {
+  border-bottom-left-radius: 8px !important;
+}
+
+.cms-texteditor table tr:last-child td:last-child {
+  border-bottom-right-radius: 8px !important;
+}
+
+/* Zebra striping for better readability */
+.cms-texteditor table tr:nth-child(even) td {
+  background-color: #f9f9f9 !important;
+}
+
+/* Hover effect */
+.cms-texteditor table tr:hover td {
+  background-color: #f1f1f1 !important;
+}
+
+/* Remove any specific border styles */
+.cms-texteditor table td[style*="border"],
+.cms-texteditor table th[style*="border"] {
+  border: 1px solid #e0e0e0 !important;
+}
+
+/* Remove width constraints */
+.cms-texteditor table[width],
+.cms-texteditor table td[width],
+.cms-texteditor table th[width] {
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+
+/* Nested tables */
+.cms-texteditor table table {
+  display: table !important;
+  margin: 0 !important;
+  /* box-shadow: none !important; */
+  border-radius: 0 !important;
+}
+
+.cms-texteditor table table th,
+.cms-texteditor table table td {
+  padding: 8px 12px !important;
+  background: transparent !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cms-texteditor table,
+  .cms-texteditor table[border],
+  .cms-texteditor table[cellspacing],
+  .cms-texteditor table[cellpadding],
+  .cms-texteditor table[style] {
+    font-size: 0.85rem !important;
+  }
+
+  .cms-texteditor table th,
+  .cms-texteditor table td {
+    padding: 8px 10px !important;
+  }
+}
+
+/* List styling */
+.cms-texteditor-ul-out ul {
+  list-style-position: unset;
+}

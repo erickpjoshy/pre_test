@@ -1,0 +1,23 @@
+.custom-scrollbar {
+  overflow-y: scroll; /* Enable vertical scrolling */
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #2a8631 #f1f1f1; /* Firefox */
+
+  &::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 50px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #2a8631;
+    border-radius: 50px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: #309939;
+  }
+
+  &::-webkit-scrollbar-button {
+    display: none; /* Remove arrows */
+  }
+}

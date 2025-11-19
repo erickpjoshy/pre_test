@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+@theme {
+  /* Font Family */
+  --font-family-inter: Inter, sans-serif;
+
+  /* Colors */
+  --color-background: hsl(0 0% 100%);
+  --color-foreground: hsl(0 0% 3.9%);
+
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(0 0% 3.9%);
+
+  --color-popover: hsl(0 0% 100%);
+  --color-popover-foreground: hsl(0 0% 3.9%);
+
+  --color-primary: #00b5ad;
+  --color-primary-foreground: hsl(0 0% 98%);
+
+  --color-secondary: #f5f5f5;
+  --color-secondary-foreground: hsl(0 0% 9%);
+
+  --color-secondaryhover: #f2f2f2;
+
+  --color-muted: hsl(0 0% 96.1%);
+  --color-muted-foreground: hsl(0 0% 45.1%);
+
+  --color-accent: hsl(0 0% 96.1%);
+  --color-accent-foreground: hsl(0 0% 9%);
+
+  --color-destructive: hsl(0 84.2% 60.2%);
+  --color-destructive-foreground: hsl(0 0% 98%);
+
+  --color-border: hsl(0 0% 80%);
+  --border-color-primary: #00b5ad;
+
+  --color-input: hsl(0 0% 89.8%);
+  --color-ring: hsl(0 0% 3.9%);
+
+  --color-chart-1: hsl(12 76% 61%);
+  --color-chart-2: hsl(173 58% 39%);
+  --color-chart-3: hsl(197 37% 24%);
+  --color-chart-4: hsl(43 74% 66%);
+  --color-chart-5: hsl(27 87% 67%);
+
+  /* Additional colors from your Tailwind config */
+  --color-teal-blue: #004d6a;
+  --color-secondary-text: #000000b3;
+  --color-aquamarine: #effefc;
+  --color-opal: #effefc80;
+  --color-opal-20: #e6f8f7;
+  --color-ruby: #fe5481;
+  --color-blush: #fff5f4;
+  --color-onyx: #0000004d;
+  --color-emerald: #00b5ad;
+  --color-jade: #effefc;
+  --color-obsidian: #0000004d;
+
+  /* Color mappings for semantic names */
+  --color-teal_blue: #004d6a;
+  --color-secondary_text: #000000b3;
+  --color-opal_20: #e6f8f7;
+
+  /* Border Radius */
+  --radius: 0.5rem;
+
+  /* Keyframes */
+  --keyframes-accordion-down: {
+    from: {
+      height: 0;
+    }
+    to: {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+
+  --keyframes-accordion-up: {
+    from: {
+      height: var(--radix-accordion-content-height);
+    }
+    to: {
+      height: 0;
+    }
+  }
+
+  /* Animations */
+  --animation-accordion-down: accordion-down 0.2s ease-out;
+  --animation-accordion-up: accordion-up 0.2s ease-out;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+body {
+  background-color: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+  -webkit-user-select: none; /* Safari */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* IE10+/Edge */
+  user-select: none; /* Standard */
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: #00b5ad auto 1px;
+}
+
+/* Container adjustments */
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+/* Custom Modal Styles */
+.custom-modal .ant-modal-content {
+  background-color: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  overflow: hidden !important;
+  border-radius: 16px !important;
+}
+
+.custom-modal .ant-modal-close {
+  color: white !important;
+}
+
+/* Custom shadow */
+.shadow-custom {
+  box-shadow: 0px 4px 25px 0px rgba(116, 116, 116, 0.1);
+}
+
+/* Tag with line */
+.tag-with-line {
+  position: relative;
+  padding-right: 10px; /* Adjust the padding as needed */
+}
+
+.tag-with-line:after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 10px; /* Adjust the height of the vertical line */
+  width: 1px; /* Adjust the thickness of the vertical line */
+  background-color: black; /* Adjust the color of the vertical line */
+}
+
+/* No scroll */
+.no-scroll {
+  overflow: hidden;
+}
+
+/* Custom styles for Swiper pagination */
+.swiper-wrapper {
+  padding-bottom: 40px;
+}
+
+.swiper-pagination-fraction,
+.swiper-pagination-custom,
+.swiper-horizontal > .swiper-pagination-bullets,
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+  bottom: var(--swiper-pagination-bottom, -6px);
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #00b5ad !important; /* Active dot color */
+}
+
+/* Ant Design Select customization */
+:where(.css-dev-only-do-not-override-1htoz2s).ant-select-outlined:not(
+    .ant-select-disabled
+  ):not(.ant-select-customize-input):not(.ant-pagination-size-changer):hover
+  .ant-select-selector,
+.ant-select-focused:where(
+    .css-dev-only-do-not-override-1htoz2s
+  ).ant-select-outlined:not(.ant-select-disabled):not(
+    .ant-select-customize-input
+  ):not(.ant-pagination-size-changer)
+  .ant-select-selector {
+  border-color: #00b5ad;
+}
+
+:where(.css-dev-only-do-not-override-1htoz2s).ant-select-single {
+  height: 44px;
+}

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+
+# Next.js build output
+.next
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+
+# Git related
+.git
+.gitignore
+
+# Docker related
+Dockerfile
+Dockerfile.dev
+docker-compose.yml
+.dockerignore
+
+# IDE related
+.idea
+.vscode
+
+# Other files that shouldn't be included
+README.md

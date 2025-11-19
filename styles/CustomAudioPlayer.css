@@ -1,0 +1,71 @@
+.rhap_container {
+  border: none !important;
+  box-shadow: none !important;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
+  background-color: transparent !important;
+}
+
+.rhap_progress-section {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+.rhap_progress-container {
+  flex: 1 !important;
+  margin: 0 !important;
+}
+
+.rhap_progress-bar {
+  background: #c7dfdd !important;
+  height: 6px !important;
+  border-radius: 4px;
+}
+
+.rhap_progress-filled {
+  background: #00b8a9 !important;
+}
+
+.rhap_progress-indicator {
+  display: none !important;
+}
+
+.rhap_time.rhap_total-time {
+  display: none !important;
+}
+
+.rhap_time.rhap_current-time {
+  color: black !important;
+  font-weight: bold;
+  font-size: 14px;
+  min-width: 40px;
+  order: 2;
+  margin: 0 !important;
+}
+
+.rhap_additional-controls {
+  display: none !important;
+}
+
+.rhap_controls-section {
+  padding-right: 0;
+}
+
+.rhap_volume-controls {
+  display: none !important;
+}
+
+.rhap_play-pause-button {
+  width: fit-content !important;
+}
+
+.rhap_additional-controls {
+  display: none !important;
+}
+
+.rhap_progress-section {
+  width: 100% !important;
+}

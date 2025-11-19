@@ -1,0 +1,15 @@
+@keyframes scroll-vertical {
+    from {
+      transform: translateY(0);
+    }
+    to {
+      transform: translateY(calc(-50% - 8px));
+    }
+  }
+  
+  .animate-scroll-vertical {
+    animation: scroll-vertical var(--animation-duration, 40s) linear infinite;
+    animation-delay: var(--animation-delay, -20s);
+    animation-direction: var(--animation-direction, forwards);
+  }
+  
